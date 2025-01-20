@@ -20,15 +20,43 @@ graph LR;
     C-->D;
 ```
 
+## Test du mindmap
+
+```mermaid
+mindmap
+  root((mindmap))
+    Origins
+      Long history
+      ::icon(fa fa-book)
+      Popularisation
+        British popular psychology author Tony Buzan
+    Research
+      On effectiveness<br/>and features
+      On Automatic creation
+        Uses
+            Creative techniques
+            Strategic planning
+            Argument mapping
+    Tools
+      Pen and paper
+      Mermaid
+```
+
 
 # Titre 2
 
 ```mermaid
 sequenceDiagram
+    autonumber
     Alice->>John: Hello John, how are you?
+    loop HealthCheck
+        John->>John: Fight against hypochondria
+    end
+    Note right of John: Rational thoughts!
     John-->>Alice: Great!
-    John ->>Pierre: Test ?
-    Alice-)John: See you later!
+    John->>Bob: How about you?
+    Bob-->>John: Jolly good!
+
 ```
 
 ## Titre 3
